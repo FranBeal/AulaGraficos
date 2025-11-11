@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AulaGraficos</string>
+    <string name="feedback_inicial">Toque em uma barra para ver o valor!</string>
+</resources>
